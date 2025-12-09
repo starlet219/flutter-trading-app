@@ -76,6 +76,3 @@ dependencies:
   # Dependency for Web Socket Channels
   web_socket_channel: ^2.1.0
 ```
-
-## Developer
-[Usama Sarwar](https://github.com/UsamaSarwar)
